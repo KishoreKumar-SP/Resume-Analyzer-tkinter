@@ -1,7 +1,4 @@
 # Resume-Analyzer-tkinter
-A Python Tkinter desktop app that analyzes resumes, extracts key information, and helps evaluate candidate profiles.
-
-# 📄 Resume Analyzer
 
 A simple Python desktop application built with **Tkinter** that analyzes a resume against a job description and identifies relevant, matched, and missing skills.
 
